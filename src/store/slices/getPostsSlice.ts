@@ -26,6 +26,8 @@ export const getPostsSlice = createSlice({
     getPostsRequest: (state, action: PayloadAction<ApiPayload>) => {
       console.log("callback actions", action.payload?.callback, action.payload);
       state.loading = true;
+      action.payload?.callback,
+      action.payload
     },
     getPostsSuccess: (state, action: PayloadAction<{status: number, data: any[], message: string}>) => {
       state.loading = false;
