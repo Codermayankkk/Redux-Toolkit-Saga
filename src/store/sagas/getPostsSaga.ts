@@ -26,7 +26,8 @@ function* getPosts(action: any): any {
     );
     if (callback){
       callback(
-        response?.status, response?.data, "Success");
+        response?.status, response?.data, "Success"
+      );
     }
   } catch (error: any) {
     console.log("GET_POSTS_FAILURE :", {
